@@ -1,9 +1,7 @@
 
-
-
-
-TOKEN BOT
-
+# Mendapatkan Bot Token dari Bot Father
+ 
+Buka telegram, cari user @BotFather
 
 
 # Install NodeJS
@@ -89,3 +87,9 @@ MAX_RECONNECT_RETRIES="5"
 SSE_MAX_QR_GENERATION="10"
 LOG_LEVEL="debug"
 ```
+
+
+![Pasted image 20240719071309](https://github.com/user-attachments/assets/ee5c4aba-5d52-4038-aef2-21c0d342769f)
+![Pasted image 20240719072349](https://github.com/user-attachments/assets/ae63cd1a-03f4-4066-ab8e-bf11a2765a88)
+![Pasted image 20240719072829](https://github.com/user-attachments/assets/04445b85-c991-4fde-8c13-ba669b7869ba)
+
