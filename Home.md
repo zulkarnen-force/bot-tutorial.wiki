@@ -24,6 +24,8 @@ npm install
 npm run dev
 ```
 
+rename .env.example jadi .env
+
 
 # Install Ngrok
 
